@@ -1,64 +1,77 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Olá,%20eu%20sou%20o%20Neilson%20👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+# Neilson Ferreira
 
-<h3 align="center">Estudante de Engenharia de Software · Front-end · Java · Python · Linux</h3>
-
----
-
-### 🧑‍💻 Sobre mim
-
-- 🎓 Estudando **Engenharia de Software** (LPOO, Java, banco de dados)
-- 🌐 Construindo projetos de **front-end** com HTML, CSS e JavaScript
-- 🐧 Automatizando servidores **Linux** com Shell Script (IaC)
-- 📚 Fazendo cursos e bootcamps na **DIO** e na **Udemy**
-- 📺 Compartilho conteúdo sobre programação no YouTube e Instagram
+**Neilson Ferreira – Soluções em TI**
+Técnico e consultor de TI · Redes · Segurança · Suporte · Desenvolvimento
 
 ---
 
-### 🛠️ Tecnologias e ferramentas
+## Sobre mim
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,bash,linux,git,github,vscode&perline=10" />
-</p>
+Sou técnico e consultor de TI. Planejo, configuro e mantenho redes cabeadas e Wi-Fi, cuido da segurança e do acesso remoto e resolvo problemas de conectividade no dia a dia de empresas e instituições. Também desenvolvo ferramentas e sistemas que tornam esse trabalho mais rápido e confiável, e documento cada implantação para facilitar a manutenção.
 
----
+## Formação
 
-### 📊 Estatísticas
+- **Sistemas de Informação** · Universidade do Estado de Mato Grosso (UNEMAT)
+- **Redes de Computadores** · Universidade de Cuiabá (UNIC)
 
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Neilson-hub&theme=tokyonight&hide_border=true&locale=pt_BR" />
-</p>
+## Áreas de atuação
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Neilson-hub&theme=tokyonight" />
-</p>
+### 🌐 Redes cabeadas e Wi-Fi
+Projeto e configuração de redes com MikroTik e UniFi, VLANs, roteamento e failover entre links de internet.
 
----
+### 🔐 Segurança de redes e acesso remoto
+Regras de firewall, segmentação da rede por perfil de acesso e VPN com WireGuard.
 
-### 📌 Projetos em destaque
+### 🩺 Diagnóstico e suporte técnico
+Análise de tráfego e investigação de latência, perda de pacotes e falhas de DNS.
 
-| Projeto | Descrição | Tecnologia |
-|---|---|---|
-| [Relogio-HTML-CSS](https://github.com/Neilson-hub/Relogio-HTML-CSS) | Relógio feito com HTML e CSS | CSS |
-| [HTML-CSS-e-cubo-](https://github.com/Neilson-hub/HTML-CSS-e-cubo-) | Cubo 3D verde com HTML e CSS | CSS |
-| [one-piece](https://github.com/Neilson-hub/one-piece) | Página temática de One Piece | HTML |
-| [linux-projeto1-iac](https://github.com/Neilson-hub/linux-projeto1-iac) | Infraestrutura como código no Linux | Shell |
-| [linux-projeto2-iac](https://github.com/Neilson-hub/linux-projeto2-iac) | Provisionamento de servidor Apache2 | Shell |
-| [dio-java-basico](https://github.com/Neilson-hub/dio-java-basico) | Conteúdo do curso de Java Básico | Java |
+### 📹 CFTV e infraestrutura física
+Câmeras IP, DVRs e NVRs, cabeamento estruturado e planejamento de racks.
 
----
+### 💻 Desenvolvimento e automação
+Sistemas internos, ferramentas de diagnóstico para Windows em C#/.NET, aplicações web com Node.js e SQLite e scripts para Linux.
 
-### 📫 Vamos nos conectar!
+### 📄 Documentação técnica
+Manuais, diagramas de topologia e relatórios de implantação e testes.
 
-<p align="center">
-  <a href="https://www.youtube.com/@neilsonferreira96" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://instagram.com/neilsoncorithians" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://discord.gg/5DVhGKVf4h" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-  <a href="mailto:neilsoncorinthians@hotmail.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/neilson-ferreira/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
+## Projetos em destaque
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Neilson-hub&label=Visitas&color=1f6feb&style=flat" />
-</p>
+### [Manual de Redes](https://github.com/Neilson-hub/manual-redes)
+Guia prático para implantar uma rede local com MikroTik e Ubiquiti, para até 48 pontos cabeados e 20 dispositivos Wi-Fi. Cobre topologia, configuração básica, segurança física, firewall, VLANs, Wi-Fi, failover automático e monitoramento.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
+### [Automação Linux: usuários, grupos e permissões](https://github.com/Neilson-hub/linux-projeto1-iac)
+Script em Shell que cria a estrutura de diretórios, os grupos e os usuários de um servidor e define as permissões de acesso de cada setor.
+
+### [Automação Linux: servidor web Apache](https://github.com/Neilson-hub/linux-projeto2-iac)
+Script em Shell que atualiza o servidor, instala o Apache e publica uma aplicação web automaticamente.
+
+### Outros projetos (privados)
+- **Editor 3D de racks** · planejamento e dimensionamento de racks com visualização em 3D e geração de relatórios técnicos.
+- **Ferramenta portátil de diagnóstico** · aplicativo para Windows que reúne testes de rede usados no atendimento em campo.
+- **Sistema de agendamento escolar** · aplicação web para reservar o laboratório de informática de uma escola.
+
+## Tecnologias
+
+- **Redes:** MikroTik RouterOS, Ubiquiti UniFi, WireGuard, Wireshark
+- **Desenvolvimento:** C#/.NET, JavaScript, Node.js, SQLite
+- **Sistemas e automação:** Linux, Shell Script, Git
+- **Documentação:** Markdown, Mermaid, Draw.io
+
+<details>
+<summary><strong>Projetos de estudo</strong></summary>
+
+<br>
+
+- [Relógio em HTML e CSS](https://github.com/Neilson-hub/Relogio-HTML-CSS)
+- [Cubo 3D em HTML e CSS](https://github.com/Neilson-hub/HTML-CSS-e-cubo-)
+- [Página temática de One Piece](https://github.com/Neilson-hub/one-piece)
+- [Exercícios de Java básico](https://github.com/Neilson-hub/dio-java-basico)
+- [Todos os repositórios](https://github.com/Neilson-hub?tab=repositories)
+
+</details>
+
+## Contato
+
+- **LinkedIn:** [linkedin.com/in/neilson-ferreira](https://www.linkedin.com/in/neilson-ferreira/)
+- **E-mail:** [neilsoncorinthians@hotmail.com](mailto:neilsoncorinthians@hotmail.com)
+- **YouTube:** [Neilson Ferreira](https://www.youtube.com/@neilsonferreira96)
