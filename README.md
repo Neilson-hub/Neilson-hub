@@ -1,64 +1,47 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Olá,%20eu%20sou%20o%20Neilson%20👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+# Neilson Ferreira
 
-<h3 align="center">Estudante de Engenharia de Software · Front-end · Java · Python · Linux</h3>
+**Soluções em TI · Infraestrutura de redes · Desenvolvimento de software**
 
----
+[Ver repositórios](https://github.com/Neilson-hub?tab=repositories)
 
-### 🧑‍💻 Sobre mim
+## Sobre mim
 
-- 🎓 Estudando **Engenharia de Software** (LPOO, Java, banco de dados)
-- 🌐 Construindo projetos de **front-end** com HTML, CSS e JavaScript
-- 🐧 Automatizando servidores **Linux** com Shell Script (IaC)
-- 📚 Fazendo cursos e bootcamps na **DIO** e na **Udemy**
-- 📺 Compartilho conteúdo sobre programação no YouTube e Instagram
+Trabalho como técnico e consultor de TI, com foco em infraestrutura de redes, conectividade e suporte. Também desenvolvo ferramentas para o trabalho de campo e sistemas internos para rotinas escolares.
 
----
+## Áreas de atuação
 
-### 🛠️ Tecnologias e ferramentas
+| Área | O que faço |
+| --- | --- |
+| **Redes cabeadas e Wi-Fi** | Planejo e configuro redes com MikroTik e UniFi, incluindo VLANs, redes sem fio e redundância de internet. |
+| **Segurança e acesso remoto** | Configuro firewalls, separo redes por perfil de acesso e implanto VPNs com WireGuard. |
+| **Diagnóstico e suporte** | Investigo falhas de conectividade com testes de latência, perda de pacotes, DNS e análise de tráfego. |
+| **CFTV e infraestrutura física** | Planejo racks e cabeamento e trabalho com câmeras IP, DVRs e NVRs. |
+| **Software e automação** | Desenvolvo sistemas internos, ferramentas de diagnóstico para Windows e scripts para provisionamento de servidores Linux. |
+| **Documentação técnica** | Produzo manuais, diagramas de topologia e relatórios de testes para implantação e manutenção. |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,bash,linux,git,github,vscode&perline=10" />
-</p>
+## Projetos públicos
 
----
+| Projeto | O que você encontra |
+| --- | --- |
+| [Manual de Redes](https://github.com/Neilson-hub/manual-redes) | Documentação voltada à implantação e manutenção de redes. |
+| [Infraestrutura como código no Linux](https://github.com/Neilson-hub/linux-projeto1-iac) | Projeto de automação de configurações com Shell Script. |
+| [Provisionamento de servidor Apache](https://github.com/Neilson-hub/linux-projeto2-iac) | Projeto de instalação e configuração automatizada do Apache no Linux. |
 
-### 📊 Estatísticas
+Também trabalho em um editor 3D para planejamento de racks, uma ferramenta portátil de diagnóstico de redes e um sistema de agendamento de laboratório escolar.
 
-<p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Neilson-hub&theme=tokyonight&hide_border=true&locale=pt_BR" />
-</p>
+## Tecnologias e ferramentas
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Neilson-hub&theme=tokyonight" />
-</p>
+- **Redes** · MikroTik RouterOS, Ubiquiti UniFi, WireGuard e Wireshark
+- **Software** · C#/.NET, JavaScript, Node.js, SQLite e Caddy
+- **Automação e documentação** · Linux, Shell Script, Git, Mermaid e Draw.io
 
----
+<details>
+<summary>Projetos de estudo e experimentos</summary>
 
-### 📌 Projetos em destaque
+- [Relógio em HTML e CSS](https://github.com/Neilson-hub/Relogio-HTML-CSS)
+- [Cubo 3D em HTML e CSS](https://github.com/Neilson-hub/HTML-CSS-e-cubo-)
+- [Página temática de One Piece](https://github.com/Neilson-hub/one-piece)
+- [Exercícios de Java básico](https://github.com/Neilson-hub/dio-java-basico)
 
-| Projeto | Descrição | Tecnologia |
-|---|---|---|
-| [Relogio-HTML-CSS](https://github.com/Neilson-hub/Relogio-HTML-CSS) | Relógio feito com HTML e CSS | CSS |
-| [HTML-CSS-e-cubo-](https://github.com/Neilson-hub/HTML-CSS-e-cubo-) | Cubo 3D verde com HTML e CSS | CSS |
-| [one-piece](https://github.com/Neilson-hub/one-piece) | Página temática de One Piece | HTML |
-| [linux-projeto1-iac](https://github.com/Neilson-hub/linux-projeto1-iac) | Infraestrutura como código no Linux | Shell |
-| [linux-projeto2-iac](https://github.com/Neilson-hub/linux-projeto2-iac) | Provisionamento de servidor Apache2 | Shell |
-| [dio-java-basico](https://github.com/Neilson-hub/dio-java-basico) | Conteúdo do curso de Java Básico | Java |
+</details>
 
----
-
-### 📫 Vamos nos conectar!
-
-<p align="center">
-  <a href="https://www.youtube.com/@neilsonferreira96" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://instagram.com/neilsoncorithians" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://discord.gg/5DVhGKVf4h" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-  <a href="mailto:neilsoncorinthians@hotmail.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/neilson-ferreira/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Neilson-hub&label=Visitas&color=1f6feb&style=flat" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
