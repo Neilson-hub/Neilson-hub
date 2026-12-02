@@ -1,64 +1,129 @@
-# Neilson Ferreira
+<div align="center">
 
-**Neilson Ferreira – Soluções em TI**<br>
-Técnico e consultor de TI · Redes · Segurança · Suporte · Desenvolvimento
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:1f6feb&height=220&section=header&text=Neilson%20Ferreira&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Solu%C3%A7%C3%B5es%20em%20TI%20%C2%B7%20Redes%20%C2%B7%20Seguran%C3%A7a%20%C2%B7%20Desenvolvimento&descAlignY=56&descSize=18" width="100%" alt="Neilson Ferreira – Soluções em TI"/>
 
----
+<a href="https://www.linkedin.com/in/neilson-ferreira/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:neilsoncorinthians@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
+<a href="https://www.youtube.com/@neilsonferreira96"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 
-## Sobre mim
+</div>
 
-Sou técnico e consultor de TI. Planejo, configuro e mantenho redes cabeadas e Wi-Fi, cuido da segurança e do acesso remoto e resolvo problemas de conectividade no dia a dia de empresas e instituições. Também desenvolvo ferramentas e sistemas que tornam esse trabalho mais rápido e confiável, e documento cada implantação para facilitar a manutenção.
+## 👋 Sobre mim
 
-## Formação
+Sou **técnico e consultor de TI**, formado em **Sistemas de Informação** pela UNEMAT e em **Redes de Computadores** pela UNIC. Planejo, configuro e mantenho redes cabeadas e Wi-Fi, cuido da segurança e do acesso remoto e resolvo problemas de conectividade para empresas e instituições. Também desenvolvo ferramentas e sistemas que deixam esse trabalho mais rápido e confiável, e documento cada implantação.
 
-- **Sistemas de Informação** · Universidade do Estado de Mato Grosso (UNEMAT)
-- **Redes de Computadores** · Universidade de Cuiabá (UNIC)
+## 🎓 Formação
 
-## Áreas de atuação
+| Curso | Instituição | Situação |
+|---|---|---|
+| 🎓 Sistemas de Informação | Universidade do Estado de Mato Grosso (UNEMAT) | ✅ Concluído |
+| 🎓 Redes de Computadores | Universidade de Cuiabá (UNIC) | ✅ Concluído |
+
+## ⚡ Áreas de atuação
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌐 Redes cabeadas e Wi-Fi
-Projeto e configuração de redes com MikroTik e UniFi, VLANs, roteamento e failover entre links de internet.
+MikroTik, UniFi, VLANs, roteamento e failover de internet.
 
-### 🔐 Segurança de redes e acesso remoto
-Regras de firewall, segmentação da rede por perfil de acesso e VPN com WireGuard.
+</td>
+<td width="50%" valign="top">
 
-### 🩺 Diagnóstico e suporte técnico
-Análise de tráfego e investigação de latência, perda de pacotes e falhas de DNS.
+### 🔐 Segurança e acesso remoto
+Firewall, segmentação de rede e VPN com WireGuard.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🩺 Diagnóstico e suporte
+Análise de tráfego, latência, perda de pacotes e DNS.
+
+</td>
+<td valign="top">
 
 ### 📹 CFTV e infraestrutura física
-Câmeras IP, DVRs e NVRs, cabeamento estruturado e planejamento de racks.
+Câmeras IP, DVRs, NVRs, cabeamento e planejamento de racks.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
 
 ### 💻 Desenvolvimento e automação
-Sistemas internos, ferramentas de diagnóstico para Windows em C#/.NET, aplicações web com Node.js e SQLite e scripts para Linux.
+Sistemas internos, ferramentas para Windows em C#/.NET, web com Node.js e SQLite e scripts Linux.
+
+</td>
+<td valign="top">
 
 ### 📄 Documentação técnica
 Manuais, diagramas de topologia e relatórios de implantação e testes.
 
-## Projetos em destaque
+</td>
+</tr>
+</table>
 
-### [Manual de Redes](https://github.com/Neilson-hub/manual-redes)
-Guia prático para implantar uma rede local com MikroTik e Ubiquiti, para até 48 pontos cabeados e 20 dispositivos Wi-Fi. Cobre topologia, configuração básica, segurança física, firewall, VLANs, Wi-Fi, failover automático e monitoramento.
+## 🛠️ Tecnologias
 
-### [Automação Linux: usuários, grupos e permissões](https://github.com/Neilson-hub/linux-projeto1-iac)
-Script em Shell que cria a estrutura de diretórios, os grupos e os usuários de um servidor e define as permissões de acesso de cada setor.
+<div align="center">
 
-### [Automação Linux: servidor web Apache](https://github.com/Neilson-hub/linux-projeto2-iac)
-Script em Shell que atualiza o servidor, instala o Apache e publica uma aplicação web automaticamente.
+**Redes e segurança**<br>
+<img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik"/>
+<img src="https://img.shields.io/badge/UniFi-0559C9?style=for-the-badge&logo=ubiquiti&logoColor=white" alt="UniFi"/>
+<img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
 
-### Outros projetos (privados)
-- **Editor 3D de racks** · planejamento e dimensionamento de racks com visualização em 3D e geração de relatórios técnicos.
-- **Ferramenta portátil de diagnóstico** · aplicativo para Windows que reúne testes de rede usados no atendimento em campo.
-- **Sistema de agendamento escolar** · aplicação web para reservar o laboratório de informática de uma escola.
+**Desenvolvimento**<br>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"/>
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 
-## Tecnologias
+**Sistemas e automação**<br>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell Script"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white" alt="Mermaid"/>
 
-- **Redes:** MikroTik RouterOS, Ubiquiti UniFi, WireGuard, Wireshark
-- **Desenvolvimento:** C#/.NET, JavaScript, Node.js, SQLite
-- **Sistemas e automação:** Linux, Shell Script, Git
-- **Documentação:** Markdown, Mermaid, Draw.io
+</div>
+
+## 🚀 Projetos em destaque
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 📘 [Manual de Redes](https://github.com/Neilson-hub/manual-redes)
+Rede local com MikroTik e Ubiquiti para até 48 pontos cabeados e 20 dispositivos Wi-Fi: topologia, firewall, VLANs, Wi-Fi, failover e monitoramento.
+
+</td>
+<td width="33%" valign="top">
+
+### 🐧 [Automação Linux: usuários e permissões](https://github.com/Neilson-hub/linux-projeto1-iac)
+Script em Shell que cria diretórios, grupos e usuários e define as permissões de cada setor.
+
+</td>
+<td width="33%" valign="top">
+
+### 🌍 [Automação Linux: servidor Apache](https://github.com/Neilson-hub/linux-projeto2-iac)
+Script em Shell que atualiza o servidor, instala o Apache e publica uma aplicação web.
+
+</td>
+</tr>
+</table>
+
+**Em desenvolvimento (privados):**
+
+- 🗄️ **Editor 3D de racks**: planejamento e dimensionamento de racks com visualização 3D e relatórios técnicos.
+- 🧰 **Ferramenta portátil de diagnóstico**: aplicativo para Windows com os testes de rede do atendimento em campo.
+- 📅 **Sistema de agendamento escolar**: reserva do laboratório de informática de uma escola.
 
 <details>
-<summary><strong>Projetos de estudo</strong></summary>
+<summary><strong>📚 Projetos de estudo</strong></summary>
 
 <br>
 
@@ -70,8 +135,4 @@ Script em Shell que atualiza o servidor, instala o Apache e publica uma aplicaç
 
 </details>
 
-## Contato
-
-- **LinkedIn:** [linkedin.com/in/neilson-ferreira](https://www.linkedin.com/in/neilson-ferreira/)
-- **E-mail:** [neilsoncorinthians@hotmail.com](mailto:neilsoncorinthians@hotmail.com)
-- **YouTube:** [Neilson Ferreira](https://www.youtube.com/@neilsonferreira96)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt=""/>
