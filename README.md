@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://github.com/Neilson-hub">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Estudante+de+Engenharia+de+Software;Front-end+%7C+Java+%7C+Python+%7C+Linux;Sempre+aprendendo+algo+novo+🚀" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Estudante+de+Engenharia+de+Software;Front-end+%7C+Java+%7C+Python+%7C+Linux;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
   </a>
 </div>
 
