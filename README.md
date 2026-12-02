@@ -1,10 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Olá,%20eu%20sou%20o%20Neilson%20👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<div align="center">
-  <a href="https://github.com/Neilson-hub">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Estudante+de+Engenharia+de+Software;Front-end+%7C+Java+%7C+Python+%7C+Linux;Sempre+aprendendo+algo+novo" alt="Typing SVG" />
-  </a>
-</div>
+<h3 align="center">Estudante de Engenharia de Software · Front-end · Java · Python · Linux</h3>
 
 ---
 
